@@ -1,3 +1,5 @@
+This page describes how to build the Replay Manager.
+
 # Prerequisites
 
 * [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) version 7 update 6 or later;
