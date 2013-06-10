@@ -1,0 +1,1 @@
+Sorry! The Replay Manager binaries aren't available for download just yet. For now, if you want to run the Replay Manager yourself, you'll have to [build it from source](How to build) yourself.
