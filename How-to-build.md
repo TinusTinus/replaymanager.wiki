@@ -28,7 +28,7 @@ To build the Replay Manager, perform the following steps:
   * edit the value of `tesseract-executable-path` and point it to the Tesseract executable on your system;
 * run the following command in the `umvc3replayanalyser-parent` directory:
   * `mvn clean package`
-* if all goes well Maven will report: `BUILD SUCCESSFUL`
+* if all goes well Maven will report: `BUILD SUCCESSFUL`;
 * open `umvc3replayanalyser-assembly/target`; this directory now contains the following files:
   * `replaymanager-1.0-SNAPSHOT-linux-x64.tar.gz` (Replay Manager for 64-bit Linux);
   * `replaymanager-1.0-SNAPSHOT-linux-x86.tar.gz` (Replay Manager for 32-bit Linux);
