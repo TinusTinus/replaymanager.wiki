@@ -19,7 +19,7 @@ mvn install:install-file -Dfile=xuggle-xuggler-arch-x86_64-pc-linux-gnu.jar -Dgr
 * make sure you have a JDK (Hotspot 1.7u6 or later, preferably the latest Java release);
   * you can download the Hotspot JDK installer from [Oracle](http://java.oracle.com);
 * install Eclipse;
-  * download Eclipse (Kepler) for Java developers;
+  * download [Eclipse for Java developers](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/keplerr);
   * unzip;
 * install Lombok into your new Eclipse installation;
   * if you have already [performed a command line build](How to build) you already have the Lombok jar in your Maven repository;
