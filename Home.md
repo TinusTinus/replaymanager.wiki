@@ -4,3 +4,4 @@ Welcome to the Replay Manager wiki!
 * [[Download]]
 * [[Installation]]
 * [[How to build]]
+* [[How to set up an Eclipse workspace]]
