@@ -23,7 +23,7 @@ mvn install:install-file -Dfile=xuggle-xuggler-arch-x86_64-pc-linux-gnu.jar -Dgr
   * unzip;
 * install Lombok into your new Eclipse installation;
   * if you have already [performed a command line build](How to build) you already have the Lombok jar in your Maven repository;
-  * otherwise, you can download it from the [project site](http://projectlombok.org/download.html) (make sure to get the version specified in the Replay Manager's parent pom, since Lombok does not guarantee backwards compatibility);
+  * otherwise, you can download it from the [project site](http://projectlombok.org/download.html) (make sure to get the version specified in [the Replay Manager's parent pom](../blob/master/umvc3replayanalyser-parent/pom.xml), since Lombok does not guarantee backwards compatibility);
   * run it as an executable jar and follow the instructions;
 * make sure Eclipse is run on your JDK instead of your OS's default JRE;
   * browse to the Eclipse base directory;
