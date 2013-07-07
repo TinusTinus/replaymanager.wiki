@@ -54,6 +54,15 @@ https://github.com/TinusTinus/replaymanager.git
   * Next, Next;
   * choose a directory where to clone the git repository (I chose a directory outside of the workspace);
   * Finish;
+* import code templates;
+  * Window -> Preferences -> Java -> Code style -> Code templates -> Import...;
+  * browse to the directory where you just cloned the git repo and open tools/eclipse-codetemplates.xml;
+  * OK;
+* import code formatter settings;
+  * Window -> Preferences -> Java -> Code style -> Formatter -> Import...;
+  * browse to the directory where you just cloned the git repo and open tools/eclipse-codetemplates.xml;
+  * make sure the newly imported formatter settings are selected as the active set;
+  * OK;
 * import the Replay Manager projects into your Eclipse workspace;
   * in the Git Repositories view, right click the replaymanager repository and choose Import Projects...
   * select Import as general project;
@@ -65,5 +74,3 @@ https://github.com/TinusTinus/replaymanager.git
   * make sure the checkbox is checkd for all three projects and click Finish;
   * wait for the Building workspace task to complete;
   * in my case, both the umvc3replayanalyser and umvc3replayanalyser-assembly project had errors saying "Project configuration is not up-to-date with pom.xml"; to fix these I selected both projects, right-clicked on them and chose Maven -> Update project... -> OK;
-
-**TODO** importing Eclipse code templates, code formatter settings etc.
