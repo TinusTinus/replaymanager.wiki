@@ -1,6 +1,6 @@
 Every Java developer has their own favourite toolchain. For the Replay Manager I have mostly been working with Eclipse Juno (4.2), command line Maven 2 and Git GUI. Recently Eclipse Kepler (4.3) was released and it is the first major Eclipse release that comes with an embedded Maven 3 installation, a Maven plugin (m2e) and a Git plugin (egit). I decided to try and install Kepler and set up a new Replay Manager workspace, to see if I like it. Here's a log of what I did to set it up. If I don't discover any major reasons not to like Eclipse Kepler, this page will become a how-to guide on setting up an Eclipse workspace.
 
-Of course, if you don't like Eclipse or working with Eclipse plugins for Eclipse and/or Git, you're welcome to use your own toolchain for working on the Replay Manager.
+Of course, if you don't like Eclipse or working with Eclipse plugins for Maven and/or Git, you're welcome to use your own toolchain for working on the Replay Manager.
 
 Here's what I did. Note that you can skip the first two steps if you already [performed a command line build](How to build).
 
