@@ -69,6 +69,6 @@ https://github.com/TinusTinus/replaymanager.git
   * File -> Import... -> Maven -> Existing Maven Projects, Next;
   * click Browse..., navigate to the directory where you cloned the git repository and select the replaymanager directory, OK;
   * the Projects view should now show three projects: umvc3replayanalyser, umvc3replayanalyser-assembly and umvc3replayanalyser-parent;
-  * make sure the checkbox is checkd for all three projects and click Finish;
+  * make sure the checkbox is checked for all three projects and click Finish;
   * wait for the Building workspace task to complete;
   * in my case, both the umvc3replayanalyser and umvc3replayanalyser-assembly project had errors saying "Project configuration is not up-to-date with pom.xml"; to fix these I selected both projects, right-clicked on them and chose Maven -> Update project... -> OK;
