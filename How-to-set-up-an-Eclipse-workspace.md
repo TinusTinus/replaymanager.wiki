@@ -1,8 +1,6 @@
-Every Java developer has their own favourite toolchain. For the Replay Manager I have mostly been working with Eclipse Juno (4.2), command line Maven 2 and Git GUI. Recently Eclipse Kepler (4.3) was released and it is the first major Eclipse release that comes with an embedded Maven 3 installation, a Maven plugin (m2e) and a Git plugin (egit). I decided to try and install Kepler and set up a new Replay Manager workspace, to see if I like it. Here's a log of what I did to set it up. If I don't discover any major reasons not to like Eclipse Kepler, this page will become a how-to guide on setting up an Eclipse workspace.
+The following is a guide on how to set up an Eclipse (4.3 "Kepler") workspace for the Replay Manager. Of course, if you don't like Eclipse or working with Eclipse plugins for Maven and/or Git, you're welcome to use your own toolchain.
 
-Of course, if you don't like Eclipse or working with Eclipse plugins for Maven and/or Git, you're welcome to use your own toolchain for working on the Replay Manager.
-
-Here's what I did. Note that you can skip the first two steps if you already [performed a command line build](How to build).
+Note that you can skip the first two steps if you already [performed a command line build](How to build).
 
 * Download the following files (this is unfortunately necessary because these are not available in the public Xuggler Maven repository):
   * http://xuggle.googlecode.com/svn/trunk/repo/share/java/xuggle/xuggle-xuggler/5.4/xuggle-xuggler-arch-x86_64-w64-mingw32.jar
