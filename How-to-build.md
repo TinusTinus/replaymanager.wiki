@@ -3,7 +3,7 @@ This page describes how to build the Replay Manager.
 # Prerequisites
 
 * [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) version 7 update 6 or later;
-* [Maven](http://maven.apache.org/) version 2 (Maven 3 should also work but is untested);
+* [Maven](http://maven.apache.org/) version 3 (or 2);
 * [Git](http://git-scm.com/downloads).
 
 # How to build
