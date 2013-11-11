@@ -73,4 +73,4 @@ https://github.com/TinusTinus/replaymanager.git
   * the Projects view should now show three projects: umvc3replayanalyser, umvc3replayanalyser-assembly and umvc3replayanalyser-parent;
   * make sure the checkbox is checked for all three projects and click Finish;
   * wait for the Building workspace task to complete;
-  * in my case, both the umvc3replayanalyser and umvc3replayanalyser-assembly project had errors saying "Project configuration is not up-to-date with pom.xml"; to fix these I selected both projects, right-clicked on them and chose Maven -> Update project... -> OK;
+  * in my case, both the umvc3replayanalyser and umvc3replayanalyser-assembly project had errors saying "Project configuration is not up-to-date with pom.xml"; to fix these I selected both projects, right-clicked on them and chose Maven -> Update project... -> OK.
